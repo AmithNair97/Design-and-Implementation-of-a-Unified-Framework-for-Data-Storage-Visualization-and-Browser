@@ -1,0 +1,16 @@
+[
+    {
+        "id": "sample-user-1",
+        "name": "Admin User",
+        "email": "admin@example.com",
+        "password": "admin123",
+        "role": "Admin"
+    },
+    {
+        "id": "65ea2cc4-68ce-4197-a135-7ed10803f961",
+        "name": "amith",
+        "email": "amith@gmail.com",
+        "password": "amith123",
+        "role": "Student"
+    }
+]
